@@ -1,4 +1,4 @@
-[![turkey-run-game-01](https://make.fun/competitions/turkey-run-game-01/badge.svg)](https://make.fun/competitions/turkey-run-game-01) [![prize $250](https://make.fun/competitions/turkey-run-game-01/prize.svg)](https://make.fun/competitions/turkey-run-game-01) [![blind rounds](https://make.fun/competitions/turkey-run-game-01/rounds.svg)](https://make.fun/competitions/turkey-run-game-01)
+[![turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/competitions/turkey-run-game-01) [![rank](https://make.fun/badge/turkey-run-game-01/heavense3nt/turkey-run-game-01/rank.svg)](https://make.fun/competitions/turkey-run-game-01/leaderboard) [![reward](https://make.fun/badge/turkey-run-game-01/heavense3nt/turkey-run-game-01/reward.svg)](https://make.fun/competitions/turkey-run-game-01)
 
 # Turkey Run — The Great Thanksgiving Escape
 
